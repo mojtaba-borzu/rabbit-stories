@@ -23,3 +23,12 @@ body{margin:0;color:var(--ink);font:1rem/1.6 "Segoe UI",Arial,sans-serif;backgro
 }
 .brand-logo { display: block; border-radius: 50%; flex: none; }
 .rabbit-name { font-weight: 700; font-style: italic; color: var(--ink); }
+.reader-top { display:flex; justify-content:space-between; align-items:center; gap:1rem; }
+.share-trigger, .share-dialog button, .share-actions a { min-height:44px; padding:8px 18px; border:1px solid var(--line); border-radius:24px; background:var(--panel); color:var(--ink); font:inherit; }
+.share-trigger { color:var(--accent); }
+.share-dialog { width:min(27rem,90vw); padding:24px; background:var(--panel); color:var(--ink); border:1px solid var(--line); border-radius:18px; }
+.share-dialog::backdrop { background:#080817aa; }
+.share-dialog p { margin:8px 0; }
+.share-dialog input { width:100%; padding:10px; margin:6px 0; font:inherit; color:var(--ink); background:var(--sky); border:1px solid var(--line); border-radius:8px; }
+.share-actions { display:flex; flex-wrap:wrap; gap:6px; margin:10px 0; }
+.share-actions a { text-decoration:none; }

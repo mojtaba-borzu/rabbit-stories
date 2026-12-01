@@ -1,3 +1,4 @@
+import StoryText from './story-text';
 import Link from "next/link";
 import CategoryNav from './category-nav';
 import archive from "./stories.json";
@@ -11,10 +12,11 @@ export function Library({topic}) {
     <CategoryNav topic={topic} options={topics}/>
     <div className="grid">{selection.map(s=><Link className="card" href={"/stories/"+s.slug+"/"} key={s.slug}>
       <img src={"/orbit-"+s.art+".webp"} alt={s.alt} width="512" height="512" loading="lazy"/>
-      <div><small>{topics[s.category]}</small><h3>{s.title}</h3><p>{s.intro}</p></div>
+      <div><small>{topics[s.category]}</small><h3><StoryText>{s.title}</StoryText></h3><p><StoryText>{s.intro}</StoryText></p></div>
     </Link>)}</div>
   </section>;
 }
+
 
 
 

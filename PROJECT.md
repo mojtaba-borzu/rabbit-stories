@@ -2,7 +2,7 @@
 
 An English-language illustrated fiction journal by Mojtaba Borzu. Six rabbits operate a carrot farm in space. Each story follows a concrete small-company problem from incident to consequence to a change in working practice.
 
-The landing page features the greenhouse story and lists the entire library. Categories group stories around trust, ownership and workload. Each story has a permanent URL, an illustration and a practical team field note. The theme control remembers the reader’s light or dark preference.
+The landing page features the greenhouse story and lists the entire library. Categories group stories around trust, ownership and workload. Each story has a permanent URL, an illustration and a link to a related story. The theme control remembers the reader’s light or dark preference.
 
 ## Publishing a story
 

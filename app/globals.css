@@ -32,3 +32,4 @@ body{margin:0;color:var(--ink);font:1rem/1.6 "Segoe UI",Arial,sans-serif;backgro
 .share-dialog input { width:100%; padding:10px; margin:6px 0; font:inherit; color:var(--ink); background:var(--sky); border:1px solid var(--line); border-radius:8px; }
 .share-actions { display:flex; flex-wrap:wrap; gap:6px; margin:10px 0; }
 .share-actions a { text-decoration:none; }
+.share-trigger { width:44px; height:44px; padding:0; display:inline-grid; place-items:center; flex:none; }

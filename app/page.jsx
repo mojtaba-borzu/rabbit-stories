@@ -1,55 +1,11 @@
-"use client";
-
-import { useEffect, useState } from "react";
-import content from "./content.json";
-
-const languages = { en: "EN", ar: "العربية", fa: "فارسی" };
-
-export default function Journal() {
-  const [language, setLanguage] = useState("fa");
-  const issue = content[language];
-  useEffect(() => {
-    try {
-      const saved = localStorage.getItem("language");
-      if (Object.hasOwn(languages, saved)) setLanguage(saved);
-    } catch {}
-  }, []);
-  useEffect(() => {
-    document.documentElement.lang = language;
-    document.documentElement.dir = language === "en" ? "ltr" : "rtl";
-    document.title = issue.title;
-  }, [language, issue.title]);
-
-  function selectLanguage(code) {
-    setLanguage(code);
-    try { localStorage.setItem("language", code); } catch {}
-  }
-
-  const date = new Intl.DateTimeFormat(language, { dateStyle: "long", timeZone: "UTC" })
-    .format(new Date("2026-12-01T12:00:00Z"));
-  return <>
-    <header><b>{issue.title}</b><nav dir="ltr">
-      {Object.entries(languages).map(([code, label]) =>
-        <button key={code} lang={code} aria-pressed={code === language}
-          onClick={() => selectLanguage(code)}>{label}</button>)}
-    </nav></header>
-    <main>
-      <div className="mast">
-        <div className="rule">✳ {issue.subtitle}</div>
-        <h1>{issue.title}</h1>
-        <div className="bar"><time dateTime="2026-12-01">{date}</time><a href="#team">{issue.team}</a></div>
-      </div>
-      <section className="lead">
-        <figure><img src="/harvest.png" width="1536" height="1024" alt={issue.caption}/><figcaption>{issue.caption}</figcaption></figure>
-        <div className="story"><small>{issue.edition}</small><h2>{issue.headline}</h2><p>{issue.intro}</p>
-          <details><summary>{issue.read}</summary><p>{issue.first}</p><p>{issue.last}</p></details>
-        </div>
-      </section>
-      <section id="team"><h2>{issue.team}</h2><div id="cards">
-        {issue.crew.map(member => <article key={member.name}>
-          <small>{member.breed}</small><h3>{member.name}</h3><strong>{member.role}</strong><p>{member.trait}</p>
-        </article>)}
-      </div></section>
-    </main><footer>{issue.subtitle}</footer>
-  </>;
+import Link from "next/link";
+import {Library,stories} from "./library";
+export default function Home(){
+  const featured=stories[0];
+  return <><section className="hero"><div className="heroCopy"><span className="eyebrow"><b>✦</b> THE ORBITAL JOURNAL</span>
+    <h1>Small teams.<br/><em>Big orbits.</em></h1>
+    <p>Field stories from a rabbit farm in space, exploring the invisible forces that shape how small teams work.</p>
+    <Link className="cta" href="#library">Explore the stories</Link></div>
+    <Link className="planet" href={"/stories/"+featured.slug+"/"}><img src="/orbit-0.webp" alt={featured.alt} width="512" height="512"/><div className="tag"><small>FEATURED STORY</small><strong>{featured.title}</strong></div></Link>
+  </section><Library/></>;
 }

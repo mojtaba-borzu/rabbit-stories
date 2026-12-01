@@ -1,26 +1,13 @@
-# دفتر لانه
+# Burrow Orbit
 
-دفتر مصور یک شرکت کوچک کشت هویج، برای خواندن یک قصه در روز روی موبایل. نام مجموعه و شخصیت‌ها پیشنهادی‌اند.
+An English-language illustrated fiction journal by Mojtaba Borzu. Six rabbits operate a carrot farm in space. Each story follows a concrete small-company problem from incident to consequence to a change in working practice.
 
-## دفتر شخصیت‌ها
+The landing page features the greenhouse story and lists the entire library. Categories group stories around trust, ownership and workload. Each story has a permanent URL, an illustration and a practical team field note. The theme control remembers the reader’s light or dark preference.
 
-- نارون — صاحب مزرعه — غول فلاندری — حرف آخر را بعد از شنیدن نظر همه می‌زند.
-- ترمه — مدیر داخلی — آنگورا — شیفت‌ها را با نخ‌های رنگی روی تخته می‌چیند.
-- ریحان — مسئول کاشت — لوپ هلندی — هر ردیف را از بوی خاکش می‌شناسد.
-- خالک — مسئول کیفیت — خالدار انگلیسی — پیش از قضاوت ذره‌بینش را درمی‌آورد.
-- تارا — برداشت و بسته‌بندی — رکس — جعبه‌ها را طوری می‌چیند که یک برگ هم له نشود.
-- فندق — انبار و تحویل ابزار — کوتولهٔ هلندی — با چشم بسته هم بیلچهٔ هر کس را پیدا می‌کند.
+## Publishing a story
 
-شخصیت تازه با نام، نژاد، نقش، عادت و ارتباط مشخص با تیم اضافه می‌شود. برای تصویرسازی، گوش‌های افتاده و لباس سبز ریحان و لکه‌ها و عینک خالک ثابت بمانند.
+Agree on the day's workplace problem with the author. Write an original scene, verify any details attributed to a real event, and distinguish fictional adaptations from reported events. Add the story and its category to app/stories.json and a corresponding orbital illustration to public. Keep the URL slug stable after publication.
 
-## تولید هر شماره
+## Development
 
-۱. هر روز موضوع را با هم از یک اتفاق کاری انتخاب می‌کنیم. برای روایت واقعی، زمان، شرح اتفاق و نتیجه را از صاحب روایت می‌گیریم.
-۲. اتفاق را از نگاه یک یا دو شخصیت می‌نویسیم. جزئیات تخیلی در نسخهٔ اقتباسی مشخص می‌شوند.
-۳. یک صحنهٔ تعیین‌کننده را به سبک چاپ دستی تصویر می‌کنیم و برای آن متن جایگزین می‌نویسیم.
-۴. متن، تاریخ و تصویر در فارسی، عربی و انگلیسی بازبینی می‌شوند. پس از تأیید، شماره با تاریخ خودش منتشر می‌شود.
-
-## نسخهٔ اولیه
-
-«هویجی با دو پا» یک داستان نمونه و تخیلی است. سایت ایستا شامل شمارهٔ اول و شناسنامهٔ شش عضو است. برای اجرای پروژهٔ Next.js از npm ci و سپس npm run dev استفاده کنید. دستور npm run build نسخهٔ ایستا را در out می‌سازد. محتوای سه‌زبانه در app/content.json قرار دارد. برای شماره‌های بعدی، هر شماره به عنوان یک ورودی تاریخ‌دار مستقل نگهداری شود تا آرشیو حفظ شود.
-
+Run npm ci and npm run dev. Run npm run build to generate the static site in out.

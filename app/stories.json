@@ -1,0 +1,80 @@
+[
+  {
+    "slug": "the-quiet-greenhouse",
+    "title": "The quiet greenhouse",
+    "category": "voice",
+    "art": 0,
+    "intro": "Reyhan spots frost inside the dome. At the morning meeting, every paw stays down.",
+    "alt": "A rabbit beside a greenhouse on a floating garden",
+    "opening": "The frost was on the inside of the glass. Reyhan rubbed a circle clear with his sleeve and found the tender leaves folded like little envelopes. At breakfast, Narvan announced that the first moon harvest was on schedule. “Any problems?” he asked, already fastening his helmet. Reyhan looked at Termeh. Termeh was looking at the floor.",
+    "turn": "By evening a whole tray had wilted. Narvan wanted to know why nobody had spoken. Reyhan reminded him of last Tuesday, when a warning about a loose pipe had earned its messenger an afternoon defending her numbers. “I had a wet sleeve,” he said. “I didn't have numbers.”",
+    "ending": "At the next shift change Narvan went last. Each rabbit named one thing they might be wrong about. When Fandogh mentioned a hiss near the tank, Narvan carried the wrench himself. The hiss turned out to be harmless. He thanked Fandogh in front of the crew anyway. On Friday, Reyhan brought a damp seed tray straight to the table.",
+    "concept": "Psychological safety",
+    "lesson": "The response to a false alarm teaches everyone what the next warning will cost. Ask for one uncertain observation at handover, then show what happened when someone shared it."
+  },
+  {
+    "slug": "one-more-crate",
+    "title": "One more crate",
+    "category": "load",
+    "art": 1,
+    "intro": "Every rush order is tiny. Together, they bury the packing shift.",
+    "alt": "A cargo rabbit looking up at a tower of crates",
+    "opening": "Tara could pack twelve crates before the shuttle left. By lunch, twelve were already promised. A regular customer needed one more. Narvan said yes. So did Termeh when the café rang. Neither could see the slip tucked under the other's mug.",
+    "turn": "Tara worked through supper. The shuttle left with fourteen crates and two wrong labels. The next morning everyone praised her speed. She placed the returned crates on the table. “Which customer should I have called yesterday?” Nobody had given her authority to make that call.",
+    "ending": "They marked twelve spaces on the dispatch board. When a rush order came in on Thursday, Narvan had to point to the order it would replace. He rang that customer himself and agreed a later flight. For the first time, Tara went home while there was still light on the dome.",
+    "concept": "Invisible workload",
+    "lesson": "Make capacity visible where promises are made. When a new request arrives, ask which commitment moves and who will explain the change."
+  },
+  {
+    "slug": "the-empty-square",
+    "title": "The empty square",
+    "category": "decisions",
+    "art": 2,
+    "intro": "Two check marks on a packing slip leave one essential job undone.",
+    "alt": "Two rabbits working at a packing conveyor",
+    "opening": "Khalak ticked the square after inspecting the carrots. Tara saw his mark and sealed the crate. Forty minutes into the flight the pilot asked for the cooling pack number. The pack was still on the bench.",
+    "turn": "At the debrief, both rabbits could describe their work perfectly. To Khalak the square meant inspected. To Tara it meant ready to fly. Termeh handed them yesterday's slip and asked them to walk a crate through the room. Their paws stopped at exactly the same square.",
+    "ending": "They put the cooling pack beside the final seal and printed two separate spaces on the slip. Khalak signed for inspection. Tara wrote the pack number before sealing. On the next flight a new packer found an empty space and stopped the belt without having to guess whose job it was.",
+    "concept": "Role clarity",
+    "lesson": "Walk a real handoff with both people present. Give each decision an owner and a visible sign of completion that the next person can check."
+  },
+  {
+    "slug": "signal-after-dark",
+    "title": "Signal after dark",
+    "category": "voice",
+    "art": 3,
+    "intro": "A late message from the owner quietly rewrites the rules of the night shift.",
+    "alt": "A rabbit beside a glowing signal beacon",
+    "opening": "At 11:48 the beacon blinked. Narvan had remembered a question about tomorrow's seed order. Fandogh answered from bed. By morning three other rabbits had seen the reply and turned on their own beacons for the following night.",
+    "turn": "A week later Termeh asked why everyone looked tired. Narvan said he never expected a midnight answer. Fandogh showed him the little star he'd put beside the fastest reply. “I thought that was how you knew who cared.”",
+    "ending": "They gave urgent faults their own bell. Ordinary questions waited in the morning dispatch. That evening Narvan wrote a question, set its delivery for breakfast and left his beacon dark. Two mornings later he thanked the shift for a careful inventory count. Nobody had to lose sleep to earn that star.",
+    "concept": "Unspoken expectations",
+    "lesson": "People learn priorities from what leaders reward. Agree on one emergency channel and model the response time you actually expect elsewhere."
+  },
+  {
+    "slug": "the-only-key",
+    "title": "The only key",
+    "category": "decisions",
+    "art": 4,
+    "intro": "A locked cupboard turns the farm's most helpful rabbit into its longest queue.",
+    "alt": "A rabbit holding a key at the supply station",
+    "opening": "Fandogh knew every tool by touch. He also held the only key. On planting day six rabbits waited at his door while he repaired a pressure valve. When he returned, the seed beds had already slipped into shadow.",
+    "turn": "“Tell me sooner next time,” he said. Reyhan unfolded the request slip. It was dated Monday. Fandogh had approved it twice, once for the spade and once for the spare handle. Both were ordinary tools. Neither decision needed his judgment.",
+    "ending": "They moved everyday kits onto an open shelf with a return ledger. The sealed cupboard kept the delicate instruments. On the next planting day Reyhan signed out a spade while Fandogh finished the valve. At dusk one spade was missing. The ledger sent them to the right bed in minutes.",
+    "concept": "Delegation",
+    "lesson": "List the decisions that truly need specialist judgment. Give routine work a clear limit, a named owner and a way to trace what happened."
+  },
+  {
+    "slug": "the-last-lantern",
+    "title": "The last lantern",
+    "category": "load",
+    "art": 5,
+    "intro": "When the same rabbit closes every shift, an empty rota looks deceptively healthy.",
+    "alt": "A rabbit resting by a lantern and a wheelbarrow",
+    "opening": "Every night Tara lit the last lantern. The rota said the shift ended at six. It said nothing about washing the conveyor, counting straps or sending the pilot a final weight. Tara liked leaving a clean bench. Over time the others came to expect one.",
+    "turn": "On the night her shuttle home left early, the morning crew found six muddy trays. Termeh started to write a reminder about tidiness. Then she timed the cleanup herself. Forty minutes. The rota had assigned all forty to nobody.",
+    "ending": "For a week they logged each closing task and moved the final packing slot earlier. Closing duty rotated in pairs. When Narvan asked about the lost slot, Termeh showed him the old and new totals, including Tara's evenings. The work had always taken that long. Now the clock told the truth.",
+    "concept": "Hidden labour",
+    "lesson": "Time the work that happens after a task is marked complete. Budget for cleanup and recovery before promising the next slot."
+  }
+]

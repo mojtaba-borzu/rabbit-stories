@@ -4,7 +4,8 @@
   "description": "",
   "scripts": {
     "dev": "next dev",
-    "build": "next build"
+    "build": "next build",
+    "postbuild": "node scripts/build-worker.mjs"
   },
   "repository": {
     "type": "git",

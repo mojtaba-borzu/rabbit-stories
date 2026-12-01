@@ -1,0 +1,11 @@
+{
+  "id": "/", "name": "Burrow Orbit", "short_name": "Burrow Orbit",
+  "description": "Illustrated workplace stories from a rabbit farm in space.",
+  "lang": "en", "start_url": "/", "scope": "/", "display": "standalone",
+  "background_color": "#10101e", "theme_color": "#10101e",
+  "icons": [
+    {"src":"/icons/orbit-192.png","sizes":"192x192","type":"image/png","purpose":"any"},
+    {"src":"/icons/orbit-512.png","sizes":"512x512","type":"image/png","purpose":"any"},
+    {"src":"/icons/maskable.png","sizes":"512x512","type":"image/png","purpose":"maskable"}
+  ]
+}

@@ -11,3 +11,4 @@ Agree on the day's workplace problem with the author. Write an original scene, v
 ## Development
 
 Run npm ci and npm run dev. Run npm run build to generate the static site in out.
+Append each new story to app/stories.json with publishedAt set to its ISO publication date. The landing page and categories show the newest stories first. Earlier undated entries use reverse insertion order.

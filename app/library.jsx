@@ -1,7 +1,7 @@
 import Link from "next/link";
 import CategoryNav from './category-nav';
-import stories from "./stories.json";
-export { stories };
+import archive from "./stories.json";
+export const stories = [...archive].reverse().sort((a, b) => (b.publishedAt ?? "").localeCompare(a.publishedAt ?? ""));
 export const topics = {voice:"Trust & voice", decisions:"Decisions & ownership", load:"Workload & boundaries", ai:"AI & judgment", customers:"Customers & sales", operations:"Operations & quality"};
 
 export function Library({topic}) {
@@ -15,5 +15,6 @@ export function Library({topic}) {
     </Link>)}</div>
   </section>;
 }
+
 
 

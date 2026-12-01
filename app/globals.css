@@ -21,3 +21,4 @@ body{margin:0;color:var(--ink);font:1rem/1.6 "Segoe UI",Arial,sans-serif;backgro
     scroll-snap-align: center;
   }
 }
+.brand-logo { display: block; border-radius: 50%; flex: none; }

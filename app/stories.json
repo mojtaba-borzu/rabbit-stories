@@ -85,8 +85,8 @@
     "category": "ai",
     "slug": "the-imaginary-ferry",
     "intro": "Narvan's AI promised a Sunday ferry.",
-    "art": 3,
-    "alt": "A rabbit beside a glowing signal beacon"
+    "art": 6,
+    "alt": "A rabbit checks a booking at a closed orbital dock."
   },
   {
     "title": "The Polite Refund",
@@ -96,8 +96,8 @@
     "category": "ai",
     "slug": "the-polite-refund",
     "intro": "Three customers thanked the burrow for their refunds.",
-    "art": 4,
-    "alt": "A rabbit holding the supply station key"
+    "art": 7,
+    "alt": "Customers wait at the refund counter beside an empty till."
   },
   {
     "title": "A Beautiful Forecast",
@@ -107,8 +107,8 @@
     "category": "ai",
     "slug": "a-beautiful-forecast",
     "intro": "The forecast drew a smooth rising line, so Narvan hired a second shuttle for spring.",
-    "art": 0,
-    "alt": "A rabbit beside the orbital greenhouse"
+    "art": 8,
+    "alt": "Two rabbits study a glowing forecast chart."
   },
   {
     "title": "Names in the Compost",
@@ -118,8 +118,8 @@
     "category": "ai",
     "slug": "names-in-the-compost",
     "intro": "Termeh pasted the absence ledger into a public writing assistant to tidy its headings.",
-    "art": 3,
-    "alt": "A rabbit beside a glowing signal beacon"
+    "art": 9,
+    "alt": "A crew member spots private records on a shared screen."
   },
   {
     "title": "A Score of Ninety",
@@ -129,8 +129,8 @@
     "category": "ai",
     "slug": "a-score-of-ninety",
     "intro": "The hiring assistant gave a brilliant mechanic a low score.",
-    "art": 2,
-    "alt": "Two rabbits at the packing conveyor"
+    "art": 10,
+    "alt": "A mechanic demonstrates a repair beside the candidate scorecard."
   },
   {
     "title": "The Unread Manual",
@@ -140,8 +140,8 @@
     "category": "ai",
     "slug": "the-unread-manual",
     "intro": "AI wrote a maintenance guide before lunch.",
-    "art": 4,
-    "alt": "A rabbit holding the supply station key"
+    "art": 11,
+    "alt": "Rabbits compare a printed manual with the greenhouse pump."
   },
   {
     "title": "Eight Hundred Replies",
@@ -151,8 +151,8 @@
     "category": "ai",
     "slug": "eight-hundred-replies",
     "intro": "The dashboard celebrated eight hundred AI replies in a week.",
-    "art": 3,
-    "alt": "A rabbit beside a glowing signal beacon"
+    "art": 12,
+    "alt": "A rabbit inspects an automated support counter showing hundreds of replies."
   },
   {
     "title": "The Vanishing Apprentice",
@@ -162,8 +162,8 @@
     "category": "ai",
     "slug": "the-vanishing-apprentice",
     "intro": "Narvan let the assistant diagnose every sorter fault.",
-    "art": 4,
-    "alt": "A rabbit holding the supply station key"
+    "art": 13,
+    "alt": "An apprentice puzzles over a repair with a notebook open."
   },
   {
     "title": "Five Stars for Everything",
@@ -173,8 +173,8 @@
     "category": "ai",
     "slug": "five-stars-for-everything",
     "intro": "The team asked its assistant whether a premium carrot box was a good idea.",
-    "art": 0,
-    "alt": "A rabbit beside the orbital greenhouse"
+    "art": 14,
+    "alt": "A rabbit compares two conflicting evaluations of a carrot box."
   },
   {
     "title": "The Missing Minute",
@@ -184,8 +184,8 @@
     "category": "ai",
     "slug": "the-missing-minute",
     "intro": "An automatic summary said the crew had approved overnight deliveries.",
-    "art": 2,
-    "alt": "Two rabbits at the packing conveyor"
+    "art": 15,
+    "alt": "Crew members review the meeting record at a glowing desk."
   },
   {
     "title": "A Thousand Little Fees",
@@ -195,8 +195,8 @@
     "category": "ai",
     "slug": "a-thousand-little-fees",
     "intro": "The model cost less than one carrot label per call.",
-    "art": 3,
-    "alt": "A rabbit beside a glowing signal beacon"
+    "art": 16,
+    "alt": "A rabbit watches a retry loop spill out a long bill."
   },
   {
     "title": "Nobody at the Window",
@@ -206,8 +206,8 @@
     "category": "ai",
     "slug": "nobody-at-the-window",
     "intro": "When Narvan replaced the service window with a chatbot, ordinary delivery questions became wonderfully quick.",
-    "art": 4,
-    "alt": "A rabbit holding the supply station key"
+    "art": 17,
+    "alt": "A customer holds a damaged crate at the automated service window."
   },
   {
     "title": "The Borrowed Idea",
@@ -217,8 +217,8 @@
     "category": "voice",
     "slug": "the-borrowed-idea",
     "intro": "At breakfast, Reyhan suggested turning the seed trays sideways.",
-    "art": 0,
-    "alt": "A rabbit beside the orbital greenhouse"
+    "art": 18,
+    "alt": "A grower shows the team a sketch for turning seed trays."
   },
   {
     "title": "The Red Pencil",
@@ -228,8 +228,8 @@
     "category": "voice",
     "slug": "the-red-pencil",
     "intro": "Khalak corrected every packing slip in red and pinned it above the kettle.",
-    "art": 2,
-    "alt": "Two rabbits at the packing conveyor"
+    "art": 19,
+    "alt": "Marked packing slips crowd the wall above the workbench."
   },
   {
     "title": "The Empty Chair",
@@ -239,8 +239,8 @@
     "category": "voice",
     "slug": "the-empty-chair",
     "intro": "Termeh held planning at sunrise because everyone in the room liked it.",
-    "art": 5,
-    "alt": "A rabbit resting beside a lantern"
+    "art": 20,
+    "alt": "Night and morning workers compare schedules in the dome."
   },
   {
     "title": "Praise on Credit",
@@ -250,8 +250,8 @@
     "category": "voice",
     "slug": "praise-on-credit",
     "intro": "Narvan praised the fastest picker by name at every launch.",
-    "art": 0,
-    "alt": "A rabbit beside the orbital greenhouse"
+    "art": 21,
+    "alt": "The crew inspects rows with different watering conditions."
   },
   {
     "title": "Two Sides of the Hatch",
@@ -261,8 +261,8 @@
     "category": "voice",
     "slug": "two-sides-of-the-hatch",
     "intro": "Packing said stores was lazy.",
-    "art": 2,
-    "alt": "Two rabbits at the packing conveyor"
+    "art": 22,
+    "alt": "Two departments exchange requests across a supply hatch."
   },
   {
     "title": "The Fine Suggestion Box",
@@ -272,8 +272,8 @@
     "category": "voice",
     "slug": "the-fine-suggestion-box",
     "intro": "A brass box collected forty suggestions in a month.",
-    "art": 4,
-    "alt": "A rabbit holding the supply station key"
+    "art": 23,
+    "alt": "Rabbits open the suggestion box and examine the notes."
   },
   {
     "title": "After the Applause",
@@ -283,8 +283,8 @@
     "category": "voice",
     "slug": "after-the-applause",
     "intro": "A buyer praised Khalak's inspection report.",
-    "art": 2,
-    "alt": "Two rabbits at the packing conveyor"
+    "art": 24,
+    "alt": "The harvest crew gathers to discuss an inspection report."
   },
   {
     "title": "The Wrong Silence",
@@ -294,8 +294,8 @@
     "category": "voice",
     "slug": "the-wrong-silence",
     "intro": "Nobody objected to the new seed mix.",
-    "art": 0,
-    "alt": "A rabbit beside the orbital greenhouse"
+    "art": 25,
+    "alt": "Growers examine a new seed mix before planting."
   },
   {
     "title": "The Spare Hour",
@@ -305,8 +305,8 @@
     "category": "load",
     "slug": "the-spare-hour",
     "intro": "Termeh put an empty hour on the rota for breakdowns.",
-    "art": 1,
-    "alt": "A cargo rabbit with a stack of wooden crates"
+    "art": 26,
+    "alt": "A scheduler marks out time on the shift board."
   },
   {
     "title": "The Endless Bell",
@@ -316,8 +316,8 @@
     "category": "load",
     "slug": "the-endless-bell",
     "intro": "Every order pinged the entire crew.",
-    "art": 3,
-    "alt": "A rabbit beside a glowing signal beacon"
+    "art": 27,
+    "alt": "A rabbit's wrist alarm interrupts an inspection."
   },
   {
     "title": "The Last Ten Percent",
@@ -327,8 +327,8 @@
     "category": "load",
     "slug": "the-last-ten-percent",
     "intro": "Five projects were nearly finished.",
-    "art": 1,
-    "alt": "A cargo rabbit with a stack of wooden crates"
+    "art": 28,
+    "alt": "Unfinished shipments wait for checks at the packing bench."
   },
   {
     "title": "Lunch Under Glass",
@@ -338,8 +338,8 @@
     "category": "load",
     "slug": "lunch-under-glass",
     "intro": "The crew ate lunch beside the seedlings so someone could watch the mist valve.",
-    "art": 0,
-    "alt": "A rabbit beside the orbital greenhouse"
+    "art": 29,
+    "alt": "Crew members pause beside seedlings inside the greenhouse."
   },
   {
     "title": "The Hero Ledger",
@@ -349,8 +349,8 @@
     "category": "load",
     "slug": "the-hero-ledger",
     "intro": "Every emergency repair earned Fandogh a bright sticker.",
-    "art": 4,
-    "alt": "A rabbit holding the supply station key"
+    "art": 30,
+    "alt": "Fandogh studies a valve with a history of callouts."
   },
   {
     "title": "A Meeting for Six",
@@ -360,8 +360,8 @@
     "category": "load",
     "slug": "a-meeting-for-six",
     "intro": "Six rabbits attended the crate meeting so nobody would feel excluded.",
-    "art": 2,
-    "alt": "Two rabbits at the packing conveyor"
+    "art": 31,
+    "alt": "Six rabbits gather around a crate design."
   },
   {
     "title": "The Growing Bundle",
@@ -371,8 +371,8 @@
     "category": "load",
     "slug": "the-growing-bundle",
     "intro": "A buyer asked for ribbon on ten sample boxes.",
-    "art": 1,
-    "alt": "A cargo rabbit with a stack of wooden crates"
+    "art": 32,
+    "alt": "Ribbon and ties lie beside a sample box."
   },
   {
     "title": "Ten Open Doors",
@@ -382,8 +382,8 @@
     "category": "load",
     "slug": "ten-open-doors",
     "intro": "Narvan promised an open door.",
-    "art": 4,
-    "alt": "A rabbit holding the supply station key"
+    "art": 33,
+    "alt": "A mechanic tries to finish a pump calculation."
   },
   {
     "title": "Two Captains",
@@ -393,8 +393,8 @@
     "category": "decisions",
     "slug": "two-captains",
     "intro": "Narvan told Tara to ship the green crates.",
-    "art": 2,
-    "alt": "Two rabbits at the packing conveyor"
+    "art": 34,
+    "alt": "Two managers give instructions over the dispatch manifest."
   },
   {
     "title": "The Copper Deposit",
@@ -404,8 +404,8 @@
     "category": "decisions",
     "slug": "the-copper-deposit",
     "intro": "A new buyer offered the farm its biggest order ever.",
-    "art": 1,
-    "alt": "A cargo rabbit with a stack of wooden crates"
+    "art": 35,
+    "alt": "A grower compares a buyer's payment with the supply bill."
   },
   {
     "title": "An Expensive Bargain",
@@ -415,8 +415,8 @@
     "category": "decisions",
     "slug": "an-expensive-bargain",
     "intro": "Buying ten years of labels cut the unit price in half.",
-    "art": 1,
-    "alt": "A cargo rabbit with a stack of wooden crates"
+    "art": 36,
+    "alt": "A rabbit checks stacks of labels against a routing mark."
   },
   {
     "title": "The Fastest Wheel",
@@ -426,8 +426,8 @@
     "category": "decisions",
     "slug": "the-fastest-wheel",
     "intro": "Narvan ordered a faster washer.",
-    "art": 2,
-    "alt": "Two rabbits at the packing conveyor"
+    "art": 37,
+    "alt": "Washed carrots wait for space at the drying rack."
   },
   {
     "title": "The Lost Tuesday",
@@ -437,8 +437,8 @@
     "category": "decisions",
     "slug": "the-lost-tuesday",
     "intro": "Everyone agreed the roof needed patching soon.",
-    "art": 4,
-    "alt": "A rabbit holding the supply station key"
+    "art": 38,
+    "alt": "A crew member books a ladder for the roof repair."
   },
   {
     "title": "A Perfect First Run",
@@ -448,8 +448,8 @@
     "category": "decisions",
     "slug": "a-perfect-first-run",
     "intro": "The new feeder worked beautifully on the demonstration tray.",
-    "art": 0,
-    "alt": "A rabbit beside the orbital greenhouse"
+    "art": 39,
+    "alt": "A grower examines seeds catching in a feeder wheel."
   },
   {
     "title": "The Favourite Supplier",
@@ -459,8 +459,8 @@
     "category": "decisions",
     "slug": "the-favourite-supplier",
     "intro": "Narvan renewed his friend's crate contract with a handshake.",
-    "art": 2,
-    "alt": "Two rabbits at the packing conveyor"
+    "art": 40,
+    "alt": "A rabbit examines the corners of a shipping crate."
   },
   {
     "title": "The One Big Buyer",
@@ -470,8 +470,8 @@
     "category": "decisions",
     "slug": "the-one-big-buyer",
     "intro": "A hotel bought so many carrots that smaller cafés slipped off the route.",
-    "art": 1,
-    "alt": "A cargo rabbit with a stack of wooden crates"
+    "art": 41,
+    "alt": "A grower surveys rows of carrots ready for delivery."
   },
   {
     "title": "The Free Sample Queue",
@@ -481,8 +481,8 @@
     "category": "customers",
     "slug": "the-free-sample-queue",
     "intro": "Free soup at the dock drew a crowd.",
-    "art": 1,
-    "alt": "A cargo rabbit with a stack of wooden crates"
+    "art": 42,
+    "alt": "A soup stall welcomes rabbits at the orbital dock."
   },
   {
     "title": "The Customer Who Left",
@@ -492,8 +492,8 @@
     "category": "customers",
     "slug": "the-customer-who-left",
     "intro": "A café stopped ordering without a complaint.",
-    "art": 5,
-    "alt": "A rabbit resting beside a lantern"
+    "art": 43,
+    "alt": "A rabbit visits a café to discuss its delivery schedule."
   },
   {
     "title": "Six Kinds of Small",
@@ -503,8 +503,8 @@
     "category": "customers",
     "slug": "six-kinds-of-small",
     "intro": "The buyer asked for small carrots.",
-    "art": 2,
-    "alt": "Two rabbits at the packing conveyor"
+    "art": 44,
+    "alt": "A packer checks a carrot against the opening of a soup jar."
   },
   {
     "title": "The Loudest Request",
@@ -514,8 +514,8 @@
     "category": "customers",
     "slug": "the-loudest-request",
     "intro": "One regular wrote every week asking for violet wrapping.",
-    "art": 1,
-    "alt": "A cargo rabbit with a stack of wooden crates"
+    "art": 45,
+    "alt": "A customer examines a sleeve for a carrot box."
   },
   {
     "title": "The Discount Ladder",
@@ -525,8 +525,8 @@
     "category": "customers",
     "slug": "the-discount-ladder",
     "intro": "Sales improved each time Narvan announced a sale.",
-    "art": 1,
-    "alt": "A cargo rabbit with a stack of wooden crates"
+    "art": 46,
+    "alt": "A rabbit reviews sales figures beside a carrot display."
   },
   {
     "title": "A Promise in Small Print",
@@ -536,8 +536,8 @@
     "category": "customers",
     "slug": "a-promise-in-small-print",
     "intro": "The farm advertised delivery by dawn.",
-    "art": 3,
-    "alt": "A rabbit beside a glowing signal beacon"
+    "art": 47,
+    "alt": "The dispatch crew checks the outer-ring delivery route."
   },
   {
     "title": "The Almost Identical Tins",
@@ -547,8 +547,8 @@
     "category": "operations",
     "slug": "the-almost-identical-tins",
     "intro": "Two silver tins held seed for different harvest dates.",
-    "art": 4,
-    "alt": "A rabbit holding the supply station key"
+    "art": 48,
+    "alt": "A grower compares two similar seed tins."
   },
   {
     "title": "The Backup Drawer",
@@ -558,8 +558,8 @@
     "category": "operations",
     "slug": "the-backup-drawer",
     "intro": "Fandogh backed up the route book every Friday.",
-    "art": 3,
-    "alt": "A rabbit beside a glowing signal beacon"
+    "art": 49,
+    "alt": "A rabbit tests a backup on a spare terminal."
   },
   {
     "title": "One More Stamp",
@@ -569,8 +569,8 @@
     "category": "operations",
     "slug": "one-more-stamp",
     "intro": "Every past mistake had added a stamp to the order slip.",
-    "art": 2,
-    "alt": "Two rabbits at the packing conveyor"
+    "art": 50,
+    "alt": "A packer examines the stamps on a shipping slip."
   },
   {
     "title": "The Stale Map",
@@ -580,8 +580,8 @@
     "category": "operations",
     "slug": "the-stale-map",
     "intro": "A laminated escape map hung beside the stockroom door.",
-    "art": 4,
-    "alt": "A rabbit holding the supply station key"
+    "art": 51,
+    "alt": "A rabbit follows a wall map toward the stockroom."
   },
   {
     "title": "Three Measures",
@@ -591,8 +591,8 @@
     "category": "operations",
     "slug": "three-measures",
     "intro": "The picker counted baskets, the packer counted crates and the bookkeeper counted kilos.",
-    "art": 2,
-    "alt": "Two rabbits at the packing conveyor"
+    "art": 52,
+    "alt": "The crew weighs a full basket at a handoff."
   },
   {
     "title": "A Box for Returns",
@@ -602,8 +602,8 @@
     "category": "operations",
     "slug": "a-box-for-returns",
     "intro": "Returns went into a quiet corner.",
-    "art": 1,
-    "alt": "A cargo rabbit with a stack of wooden crates"
+    "art": 53,
+    "alt": "A rabbit investigates damaged crates from the returns cupboard."
   },
   {
     "title": "The Single Copy",
@@ -613,8 +613,8 @@
     "category": "operations",
     "slug": "the-single-copy",
     "intro": "The only planting calendar lived in Reyhan's head.",
-    "art": 0,
-    "alt": "A rabbit beside the orbital greenhouse"
+    "art": 54,
+    "alt": "Crew members draw a planting calendar together."
   },
   {
     "title": "The Second Thermometer",
@@ -624,7 +624,7 @@
     "category": "operations",
     "slug": "the-second-thermometer",
     "intro": "Khalak's cold-room chart looked perfect.",
-    "art": 0,
-    "alt": "A rabbit beside the orbital greenhouse"
+    "art": 55,
+    "alt": "A rabbit measures the temperature beside a low crate."
   }
 ]

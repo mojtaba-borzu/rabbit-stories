@@ -1,0 +1,155 @@
+{
+  "fa": {
+    "title": "دفتر لانه",
+    "subtitle": "روزنامهٔ مزرعهٔ هویج",
+    "daily": "داستان روز",
+    "team": "اهالی مزرعه",
+    "edition": "شمارهٔ اول · روایت نمونه",
+    "headline": "هویجی با دو پا",
+    "intro": "صبحِ برداشت، ریحان هویجی از خاک بیرون کشید که انگار می‌خواست خودش تا انبار راه برود.",
+    "read": "خواندن داستان",
+    "first": "ریحان هویج را روی میز خالک گذاشت. «این را توی کدام جعبه بگذارم؟» خالک خاک میان دو شاخه را شست. پوستش سالم بود. یک قاچ برید و نصفش را به ریحان داد. هر دو زیر دندانشان همان صدای ترد همیشگی را شنیدند.",
+    "last": "تارا جعبهٔ سفارشِ آشپزخانه را جلو کشید. آشپز برای سوپ هویج‌ها را رنده می‌کرد و اندازه برایش مهم نبود. ظهر، وقتی جعبهٔ خالی برگشت، روی درش با مداد نوشته بودند «اگر باز هم از آن دوتایی‌ها داشتید، سهم فردای ما!»",
+    "caption": "ریحان و خالک کنار میز سورت هویج",
+    "crew": [
+      {
+        "name": "نارون",
+        "role": "صاحب مزرعه",
+        "breed": "غول فلاندری",
+        "trait": "حرف آخر را بعد از شنیدن نظر همه می‌زند."
+      },
+      {
+        "name": "ترمه",
+        "role": "مدیر داخلی",
+        "breed": "آنگورا",
+        "trait": "شیفت‌ها را با نخ‌های رنگی روی تخته می‌چیند."
+      },
+      {
+        "name": "ریحان",
+        "role": "مسئول کاشت",
+        "breed": "لوپ هلندی",
+        "trait": "هر ردیف را از بوی خاکش می‌شناسد."
+      },
+      {
+        "name": "خالک",
+        "role": "مسئول کیفیت",
+        "breed": "خالدار انگلیسی",
+        "trait": "پیش از قضاوت ذره‌بینش را درمی‌آورد."
+      },
+      {
+        "name": "تارا",
+        "role": "برداشت و بسته‌بندی",
+        "breed": "رکس",
+        "trait": "جعبه‌ها را طوری می‌چیند که یک برگ هم له نشود."
+      },
+      {
+        "name": "فندق",
+        "role": "انبار و تحویل ابزار",
+        "breed": "کوتولهٔ هلندی",
+        "trait": "با چشم بسته هم بیلچهٔ هر کس را پیدا می‌کند."
+      }
+    ]
+  },
+  "ar": {
+    "title": "دفتر الجحر",
+    "subtitle": "يوميّات مزرعة الجزر",
+    "daily": "حكاية اليوم",
+    "team": "أهل المزرعة",
+    "edition": "العدد الأول · قصة تجريبية",
+    "headline": "جزرة بساقين",
+    "intro": "صباح الحصاد، سحب ريحان جزرة من التراب كأنها تستعد للمشي إلى المخزن.",
+    "read": "اقرأ القصة",
+    "first": "وضع ريحان الجزرة على طاولة خالك. «في أي صندوق أضعها؟» غسل خالك التراب بين ساقيها. كانت القشرة سليمة. قطع شريحة وناول ريحان نصفها. سمع كلاهما القرمشة المألوفة.",
+    "last": "سحبت تارا صندوق طلبية المطبخ. كان الطاهي يبشر الجزر للحساء ولا يهمه حجمه. عند الظهر عاد الصندوق فارغاً وعلى غطائه عبارة بالقلم الرصاص «إن وجدتم جزرة أخرى بساقين، فاحفظوها لنا للغد!»",
+    "caption": "ريحان وخالك عند طاولة فرز الجزر",
+    "crew": [
+      {
+        "name": "نارون",
+        "role": "مالك المزرعة",
+        "breed": "العملاق الفلمنكي",
+        "trait": "يسمع رأي الجميع قبل أن يقرّر."
+      },
+      {
+        "name": "ترمه",
+        "role": "مديرة العمليات",
+        "breed": "أنغورا",
+        "trait": "ترتّب المناوبات بخيوط ملوّنة على اللوح."
+      },
+      {
+        "name": "ريحان",
+        "role": "مسؤول الزراعة",
+        "breed": "هولاند لوب",
+        "trait": "يعرف كل صف من رائحة تربته."
+      },
+      {
+        "name": "خالك",
+        "role": "مسؤول الجودة",
+        "breed": "الإنجليزي المرقط",
+        "trait": "يُخرج عدسته قبل أن يحكم."
+      },
+      {
+        "name": "تارا",
+        "role": "الحصاد والتعبئة",
+        "breed": "ريكس",
+        "trait": "ترصّ الصناديق بعناية حتى لا تنسحق ورقة."
+      },
+      {
+        "name": "فندق",
+        "role": "المخزن وتسليم الأدوات",
+        "breed": "القزم الهولندي",
+        "trait": "يجد مجرفة كل عامل حتى بعينين مغمضتين."
+      }
+    ]
+  },
+  "en": {
+    "title": "The Burrow Journal",
+    "subtitle": "Dispatches from the carrot farm",
+    "daily": "Daily story",
+    "team": "Meet the crew",
+    "edition": "First edition · Pilot story",
+    "headline": "The two-legged carrot",
+    "intro": "On harvest morning, Reyhan pulled up a carrot that looked ready to walk itself to the storehouse.",
+    "read": "Read the story",
+    "first": "Reyhan laid the carrot on Khalak’s bench. “Which box gets this one?” Khalak washed the soil from the fork. The skin was sound. He sliced off a piece and split it with Reyhan. It made the same good crunch as always.",
+    "last": "Tara slid over the kitchen’s order box. The cook grated the carrots for soup, so size hardly mattered. At noon the empty box came back with a pencil note on its lid. “If you find another pair of legs, save them for our soup tomorrow!”",
+    "caption": "Reyhan and Khalak at the sorting bench",
+    "crew": [
+      {
+        "name": "Narvan",
+        "role": "Owner",
+        "breed": "Flemish Giant",
+        "trait": "Hears everyone out before making a decision."
+      },
+      {
+        "name": "Termeh",
+        "role": "Operations manager",
+        "breed": "Angora",
+        "trait": "Maps shifts with coloured thread on a board."
+      },
+      {
+        "name": "Reyhan",
+        "role": "Grower",
+        "breed": "Holland Lop",
+        "trait": "Knows every row by the smell of its soil."
+      },
+      {
+        "name": "Khalak",
+        "role": "Quality inspector",
+        "breed": "English Spot",
+        "trait": "Reaches for his lens before passing judgement."
+      },
+      {
+        "name": "Tara",
+        "role": "Harvest and packing",
+        "breed": "Rex",
+        "trait": "Packs each crate without bruising a leaf."
+      },
+      {
+        "name": "Fandogh",
+        "role": "Stores and equipment",
+        "breed": "Netherland Dwarf",
+        "trait": "Can find anyone’s trowel with his eyes shut."
+      }
+    ]
+  }
+}

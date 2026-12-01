@@ -2,7 +2,10 @@ import StoryText from './story-text';
 import Link from "next/link";
 import CategoryNav from './category-nav';
 import archive from "./stories.json";
-export const stories = [...archive].reverse().sort((a, b) => (b.publishedAt ?? "").localeCompare(a.publishedAt ?? ""));
+export const stories = [...archive].reverse().sort((a, b) => {
+  const byDate = (b.publishedAt ?? "").localeCompare(a.publishedAt ?? "");
+  return byDate || Number(b.category === "ai") - Number(a.category === "ai");
+});
 export const topics = {voice:"Trust & voice", decisions:"Decisions & ownership", load:"Workload & boundaries", ai:"AI & judgment", customers:"Customers & sales", operations:"Operations & quality"};
 
 export function Library({topic}) {
@@ -16,6 +19,7 @@ export function Library({topic}) {
     </Link>)}</div>
   </section>;
 }
+
 
 
 

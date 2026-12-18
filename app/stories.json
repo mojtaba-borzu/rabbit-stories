@@ -651,5 +651,34 @@
     ],
     "art": 56,
     "alt": "Delphi watches from the storage shed while Dalton works at the watering machine."
+  },
+  {
+    "title": "One Order, Two Boxes",
+    "slug": "one-order-two-boxes",
+    "category": "ai",
+    "publishedAt": "2026-12-18",
+    "sourceSubmission": "Original Burrow Orbit daily story, 2026-12-18",
+    "intro": "The baker ordered one box of carrots. Why did two arrive on the same flight?",
+    "art": 57,
+    "alt": "Two rabbits compare matching order slips beside two boxes of carrots in the farm office.",
+    "paragraphs": [
+      "The baker was halfway through making bread when the pilot brought in a box of carrots. She thanked him, wiped the flour off her paws and signed for it.",
+      "A minute later he came back through the door with another box.",
+      "“Did you forget something?” she asked.",
+      "“Yes,” he said. “The other half of your order.”",
+      "Back at the farm, Tara spread two order slips on the desk. Both said Friday morning. Both asked for ten kilos. Even the little note at the bottom was the same. “Please use the side door. The baby is asleep.”",
+      "Narvan had asked their new AI helper to turn every order it found in the farm’s messages into a packing slip. It had saved Tara nearly an hour a day.",
+      "“Which one did she send twice?” he asked.",
+      "Tara opened the first message. It was from the baker. The second was from Narvan.",
+      "He had sent a copy to the packing team with three words at the top. “Can you check?”",
+      "Narvan sat down. “I wanted to know if we had enough carrots.”",
+      "The extra box had already cost them a second delivery fee. The baker had paid for one box, and that was all she had room for. Narvan called the soup shop next door and found a buyer for the other one.",
+      "That afternoon, Tara gave each order a number. The number stayed with the message when anyone sent a copy. If the AI saw the same number again, it put the new message beside the first one for Tara to read.",
+      "On Friday, two more messages came in from the baker. Same date. Same carrots. Same sleeping baby.",
+      "Tara read the last line of the second message twice.",
+      "“This time I really do need two. My sister’s getting married.”",
+      "Tara added a second box to the order. Then she wrote a note for the pilot.",
+      "“Take both boxes to the side door. And please, only knock once.”"
+    ]
   }
 ]

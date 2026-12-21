@@ -709,5 +709,34 @@
       "That evening, just as the last box came aboard, the pilot clicked the button. Then he called home.",
       "“Put mine on a plate,” he said. “I’m on my way.”"
     ]
+  },
+  {
+    "title": "Three Carrots",
+    "slug": "three-carrots",
+    "category": "ai",
+    "publishedAt": "2026-12-21",
+    "sourceSubmission": "Original Burrow Orbit daily story, 2026-12-21",
+    "intro": "Every customer in the sales report bought twelve carrots. Tara knew someone was missing.",
+    "art": 59,
+    "alt": "A rabbit in a lavender apron holds a small bunch of carrots beside a much larger one at the moon farm shop.",
+    "paragraphs": [
+      "Every Monday, an old grey rabbit came into the farm shop with a little basket. She picked up a bunch of twelve carrots, turned it over and put it back.",
+      "On the fourth Monday, Tara finally asked, “What are you looking for?”",
+      "“A pair of scissors.”",
+      "Tara looked at the green string around the bunch.",
+      "“I only need three,” the rabbit said. “One for soup today and two for a pie on Wednesday. By the time I get to the last few, I can tie them in a knot.”",
+      "Tara cut the string. The rabbit paid for three carrots and went home.",
+      "That afternoon, Narvan came down from the office with a new plan. He had asked the farm’s AI helper to look through a year of sales and tell him which size bunch to sell in the new shop.",
+      "“Twelve,” he said. “Every single customer chose twelve.”",
+      "“What else could they choose?” asked Tara.",
+      "Narvan looked at the shelves. From one end of the shop to the other, every bunch had the same green knot.",
+      "“Can your helper tell us how many rabbits put a bunch back and walked out?”",
+      "He took the report upstairs. A few minutes later he came back with a pencil and a chair.",
+      "For the next hour, he sat by the door. He asked each rabbit who left empty-handed what they had hoped to find. Two wanted bread. One was waiting for a friend. Five wanted just a few carrots.",
+      "For a week, Tara put loose carrots next to the big bunches. Narvan kept two lists. One showed what people bought. The other showed what they asked for and couldn’t get.",
+      "The next Monday, the grey rabbit came back. She counted out three carrots, paused, then picked up a fourth.",
+      "“Bigger pie?” Tara asked.",
+      "“No,” she said. “I’d quite like to eat one on the way home.”"
+    ]
   }
 ]
